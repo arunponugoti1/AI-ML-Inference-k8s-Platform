@@ -1,4 +1,4 @@
-# Private GenAI Platform on GKE
+# Private GenAI Platform on GKE Cluster
 
 **Two separate projects that share one Kubernetes cluster.**
 
